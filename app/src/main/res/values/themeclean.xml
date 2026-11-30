@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema base de la aplicación -->
+    <style name="Base.Theme.CleanEnergies"
+        parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Personaliza aquí los colores base si lo necesitas -->
+    </style>
+
+    <style name="Theme.CleanEnergies"
+        parent="Base.Theme.CleanEnergies" />
+
+    <!-- CleanLogin sin ActionBar -->
+    <style name="Theme.CleanLogin"
+        parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <!-- CleanLanding con ActionBar transparente -->
+    <style name="Theme.CleanLanding"
+        parent="Theme.Material3.DayNight">
+        <item name="windowActionBarOverlay">true</item>
+        <item name="actionBarStyle">
+            @style/Widget.CleanEnergies.TransparentActionBar
+        </item>
+    </style>
+
+    <!-- Estilo transparente de la barra superior -->
+    <style name="Widget.CleanEnergies.TransparentActionBar"
+        parent="Widget.Material3.ActionBar.Solid">
+        <item name="background">@android:color/transparent</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+</resources>
