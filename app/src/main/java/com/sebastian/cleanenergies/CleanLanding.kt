@@ -12,6 +12,7 @@ class CleanLanding : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.cleanlanding)
+        supportActionBar?.setDisplayHomeAsUpEnabled(true)
 
         val root = findViewById<View>(R.id.main)
 
@@ -25,5 +26,9 @@ class CleanLanding : AppCompatActivity() {
             )
             insets
         }
+    }
+    override fun onSupportNavigateUp(): Boolean {
+        finish()
+        return true
     }
 }

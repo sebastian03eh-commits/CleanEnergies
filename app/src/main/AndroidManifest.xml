@@ -23,7 +23,7 @@
         </activity>
         <activity
             android:name=".CleanLanding"
-            android:theme="@style/Base.Theme.CleanEnergies"
+            android:theme="@style/Theme.CleanLanding"
             android:exported="false"
             android:windowSoftInputMode="adjustResize"
             android:parentActivityName=".CleanLogin"/>
