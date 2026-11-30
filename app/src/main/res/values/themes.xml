@@ -6,4 +6,9 @@
     </style>
 
     <style name="Theme.CleanEnergies" parent="Base.Theme.CleanEnergies" />
+    <style name="Theme.CleanLogin"
+        parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.CleanLanding"
+        parent="Theme.Material3.DayNight" />
 </resources>

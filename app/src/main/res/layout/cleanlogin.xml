@@ -7,7 +7,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/gradient"
-    tools:context=".login">
+    tools:context=".CleanLogin">
 
     <!-- Imagen de fondo, detrás del resto de la pantalla -->
     <ImageView
@@ -15,7 +15,7 @@
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:scaleType="fitCenter"
-        android:src="@drawable/Fondo_s"
+        android:src="@drawable/fondo"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -73,6 +73,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:text="LOGIN"
+        android:onClick="openSignUp"
         app:layout_constraintTop_toBottomOf="@id/til2"
         app:layout_constraintStart_toStartOf="@id/guideline1"
         app:layout_constraintEnd_toEndOf="@id/guideline2" />
